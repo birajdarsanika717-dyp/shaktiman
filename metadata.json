@@ -1,0 +1,5 @@
+{
+  "name": "TaxBuddy India",
+  "description": "Affordable, verified human CA consultations and year-round tax support for Indian taxpayers.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
